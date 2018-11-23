@@ -4,7 +4,7 @@ MAO reuses code from the GNU Binutils (currently v2.22) for parsing an input ass
 
 MAO currently supports i686 and x86_64 targets on Linux and Mac OS X (only tested on Leopard). Please note any host-specific instructions below.
 
-```
+```sh
 #
 #=========================================================
 # MAO Sources
