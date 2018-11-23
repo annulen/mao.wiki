@@ -116,7 +116,7 @@ MaoRelaxer::InvalidateSizeMap(function_->GetSection());
 CFG::InvalidateCFG(function_);
 ```
 
-Complete pass
+### Complete pass
 
 ```c++
      1  #include "MaoCFG.h"
@@ -198,7 +198,7 @@ $ ../bin/mao-x86_64-linux --mao=MAOLOOPSIZEINFO=trace[3],print_sizes ../tests/lo
 [MAOLOOPSIZEINFO]       size 16
 ```
 
-Plugin
+### Plugin
 
 To compile a pass as a plugin (dynamically loadable library), the following changes are needed.
 
