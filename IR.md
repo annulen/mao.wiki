@@ -87,11 +87,12 @@ MaoEntry also has the methods to insert to or remove from new entries. The relev
 ### Directive
 
 The DirectiveEntry class represents assembler directives such as .byte, .word, .p2align, etc. A directive consists of an opcode and a vector of operands. The operands are represented by an inner Operand class. The opcode of the directive is returned by the op() method and the const Operand *GetOperand(int num) returns a particular operand of the directive.
-Label
 
+### Label
 
-### The LabelEntry class represents the labels in the assembly program. The const char *name() method returns the label name.
-Instruction
+The LabelEntry class represents the labels in the assembly program. The const char *name() method returns the label name.
+
+### Instruction
 
 The InstructionEntry class stores the assembly instructions. This class is essentially a wrapper around the struct i386_insn structure implemented in the binutils package. The i386_insn structure contains the details of the instructions in a decoded form as well as the details of its operands. InstructionEntry abstracts out the details of this structure by providing useful methods that categorize the instruction type (bool IsCall(), bool IsAdd(), bool IsControlTransfer()), query about the operands (bool IsMemOperand(const unsigned int op_index) const, bool IsImmediateOperand(const unsigned int op_index) const, bool IsRegisterOperand(const unsigned int op_index) const), and so on. If these APIs do not provide the needed functionality, developers should add relevant methods to InstructionEntry instead of accessing the fields directly in the passes.
 
