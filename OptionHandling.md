@@ -48,7 +48,7 @@ Pass: REDTEST
 
 Passes are invoked when they are specified on the command line. Please remember to specify an ASM pass at the end to force output of an actual asssembly file. A simple MAO invocation to just parse an assembly file and output it right after that would lool like this:
 
-   ../bin/mao-x86_64-linux --mao=ASM=o[/dev/null]:LFIND=vcg+trace[0] loop2.s
+    ../bin/mao-x86_64-linux --mao=ASM=o[/dev/null]:LFIND=vcg+trace[0] loop2.s
 
 Pass-specific Options
 
