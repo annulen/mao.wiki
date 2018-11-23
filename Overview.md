@@ -4,13 +4,13 @@ MAO is a stand alone tool that takes assembly code as input and translates it to
 
 The current MAO version is a fully functioning prototype targeting x86, with big plans for the future. It is deployed in production at Google.
 
-For discussions, please use mao-project@googlegroups.com
-Research Papers
+### Research Papers
 
-MAO — An extensible micro-architectural optimizer, CGO 2012, Robert Hundt, Easwaran Raman, Martin Thuresson, Neil Vachharajani, Google Inc.
+[MAO — An extensible micro-architectural optimizer](https://ieeexplore.ieee.org/document/5764669/), CGO 2012, Robert Hundt, Easwaran Raman, Martin Thuresson, Neil Vachharajani, Google Inc.
 
-Compiler techniques to improve dynamic branch prediction for indirect jump and call instructions, HiPeac 2012, Jason McCandless, David Gregg, Trinity College Dublin, Ireland
-Development
+[Compiler techniques to improve dynamic branch prediction for indirect jump and call instructions](https://dl.acm.org/citation.cfm?id=2086703&preflayout=tabs), HiPeac 2012, Jason McCandless, David Gregg, Trinity College Dublin, Ireland
+
+### Development
 
 For Users | For Developers
 --------- | -------------
