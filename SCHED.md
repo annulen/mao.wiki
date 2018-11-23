@@ -1,4 +1,4 @@
-##SCHED - Instruction Scheduling
+## SCHED - Instruction Scheduling
 ### Description
 
 This pass scheduled instructions at the basic block level. The scheduler first splits the entries in a basic block into scheduler nodes. A scheduler node is a consecutive sequence of entries that need to be together to preserve program semantics. Then a dependence DAG is constructed between the scheduler nodes. Memory dependences are conservatively handled by treating any two memory operations to be dependent on each other. A list scheduling algorithm is used to schedule the nodes of the dependence DAG. It considers the set of available nodes (nodes whose predecessors are scheduled) and picks one based on some4 priority.
